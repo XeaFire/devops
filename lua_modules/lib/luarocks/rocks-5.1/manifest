@@ -1,0 +1,346 @@
+commands = {}
+dependencies = {
+   dkjson = {
+      ["2.10-1"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               },
+               {
+                  op = "<",
+                  version = {
+                     5, 6, string = "5.6"
+                  }
+               }
+            },
+            name = "lua"
+         }
+      }
+   },
+   luafilesystem = {
+      ["1.9.0-1"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               }
+            },
+            name = "lua"
+         }
+      }
+   },
+   luasocket = {
+      ["3.1.0-1"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               }
+            },
+            name = "lua"
+         }
+      }
+   },
+   lzlib = {
+      ["0.4.1.53-4"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               }
+            },
+            name = "lua"
+         }
+      }
+   },
+   mimetypes = {
+      ["1.1.0-2"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               }
+            },
+            name = "lua"
+         }
+      }
+   },
+   pegasus = {
+      ["1.1.0-0"] = {
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     5, 1, string = "5.1"
+                  }
+               }
+            },
+            name = "lua"
+         },
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     1, 0, 0, revision = 1, string = "1.0.0-1"
+                  }
+               }
+            },
+            name = "mimetypes"
+         },
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     0, 1, 0, revision = 0, string = "0.1.0-0"
+                  }
+               }
+            },
+            name = "luasocket"
+         },
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     1, 6, string = "1.6"
+                  }
+               }
+            },
+            name = "luafilesystem"
+         },
+         {
+            constraints = {
+               {
+                  op = ">=",
+                  version = {
+                     0, 4, 1, 53, revision = 1, string = "0.4.1.53-1"
+                  }
+               }
+            },
+            name = "lzlib"
+         }
+      }
+   }
+}
+modules = {
+   dkjson = {
+      "dkjson/2.10-1"
+   },
+   gzip = {
+      "lzlib/0.4.1.53-4"
+   },
+   lfs = {
+      "luafilesystem/1.9.0-1"
+   },
+   ltn12 = {
+      "luasocket/3.1.0-1"
+   },
+   mime = {
+      "luasocket/3.1.0-1"
+   },
+   ["mime.core"] = {
+      "luasocket/3.1.0-1"
+   },
+   mimetypes = {
+      "mimetypes/1.1.0-2"
+   },
+   ["mimetypes.extensions"] = {
+      "mimetypes/1.1.0-2"
+   },
+   ["mimetypes.filenames"] = {
+      "mimetypes/1.1.0-2"
+   },
+   ["mimetypes.generated"] = {
+      "mimetypes/1.1.0-2"
+   },
+   ["pegasus.compress"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.handler"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.init"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.log"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.plugins.compress"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.plugins.downloads"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.plugins.files"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.plugins.router"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.plugins.tls"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.request"] = {
+      "pegasus/1.1.0-0"
+   },
+   ["pegasus.response"] = {
+      "pegasus/1.1.0-0"
+   },
+   socket = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.core"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.ftp"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.headers"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.http"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.serial"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.smtp"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.tp"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.unix"] = {
+      "luasocket/3.1.0-1"
+   },
+   ["socket.url"] = {
+      "luasocket/3.1.0-1"
+   },
+   zlib = {
+      "lzlib/0.4.1.53-4"
+   }
+}
+repository = {
+   dkjson = {
+      ["2.10-1"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {},
+            modules = {
+               dkjson = "dkjson.lua"
+            }
+         }
+      }
+   },
+   luafilesystem = {
+      ["1.9.0-1"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {},
+            modules = {
+               lfs = "lfs.so"
+            }
+         }
+      }
+   },
+   luasocket = {
+      ["3.1.0-1"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {},
+            modules = {
+               ltn12 = "ltn12.lua",
+               mime = "mime.lua",
+               ["mime.core"] = "mime/core.so",
+               socket = "socket.lua",
+               ["socket.core"] = "socket/core.so",
+               ["socket.ftp"] = "socket/ftp.lua",
+               ["socket.headers"] = "socket/headers.lua",
+               ["socket.http"] = "socket/http.lua",
+               ["socket.serial"] = "socket/serial.so",
+               ["socket.smtp"] = "socket/smtp.lua",
+               ["socket.tp"] = "socket/tp.lua",
+               ["socket.unix"] = "socket/unix.so",
+               ["socket.url"] = "socket/url.lua"
+            }
+         }
+      }
+   },
+   lzlib = {
+      ["0.4.1.53-4"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {},
+            modules = {
+               gzip = "gzip.lua",
+               zlib = "zlib.so"
+            }
+         }
+      }
+   },
+   mimetypes = {
+      ["1.1.0-2"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {},
+            modules = {
+               mimetypes = "mimetypes.lua",
+               ["mimetypes.extensions"] = "mimetypes/extensions.lua",
+               ["mimetypes.filenames"] = "mimetypes/filenames.lua",
+               ["mimetypes.generated"] = "mimetypes/generated.lua"
+            }
+         }
+      }
+   },
+   pegasus = {
+      ["1.1.0-0"] = {
+         {
+            arch = "installed",
+            commands = {},
+            dependencies = {
+               luafilesystem = "1.9.0-1",
+               luasocket = "3.1.0-1",
+               lzlib = "0.4.1.53-4",
+               mimetypes = "1.1.0-2"
+            },
+            modules = {
+               ["pegasus.compress"] = "pegasus/compress.lua",
+               ["pegasus.handler"] = "pegasus/handler.lua",
+               ["pegasus.init"] = "pegasus/init.lua",
+               ["pegasus.log"] = "pegasus/log.lua",
+               ["pegasus.plugins.compress"] = "pegasus/plugins/compress.lua",
+               ["pegasus.plugins.downloads"] = "pegasus/plugins/downloads.lua",
+               ["pegasus.plugins.files"] = "pegasus/plugins/files.lua",
+               ["pegasus.plugins.router"] = "pegasus/plugins/router.lua",
+               ["pegasus.plugins.tls"] = "pegasus/plugins/tls.lua",
+               ["pegasus.request"] = "pegasus/request.lua",
+               ["pegasus.response"] = "pegasus/response.lua"
+            }
+         }
+      }
+   }
+}
